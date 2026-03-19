@@ -2,7 +2,7 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<title>Someone for Coffee - דוח באגים 16.3.2026</title>
+<title>Someone for Coffee - דוח באגים ועדכונים 19.3.2026</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: 'Segoe UI', Arial, sans-serif; background: #f5f5f5; color: #1a1a1a; direction: rtl; }
@@ -71,14 +71,15 @@
 <body>
 
 <div class="header">
-  <h1>Someone for Coffee - דוח באגים</h1>
-  <div class="sub">סיכום בדיקות QA - אנדרואיד | 16.3.2026</div>
+  <h1>Someone for Coffee - דוח באגים ועדכונים</h1>
+  <div class="sub">סיכום בדיקות QA - אנדרואיד | 16.3.2026 | עודכן: 19.3.2026</div>
   <div class="meta">
     <span class="meta-item">בודקת: גלית (972544417626)</span>
     <span class="meta-item">סביבה: פרודקשן / אנדרואיד</span>
     <span class="meta-item">תאריך: 16.3.2026</span>
-    <span class="meta-item">מקורות: 2 שיחות ווצאפ</span>
+    <span class="meta-item">מקורות: 2 שיחות ווצאפ + מייל מגלית 19.3</span>
     <span class="meta-item">עודכן מ-Jira: 18.3.2026</span>
+    <span class="meta-item" style="background:rgba(255,255,255,0.3); font-weight:700;">השקה: 12/4 | גרסה לחנויות: 1/4</span>
   </div>
 </div>
 
@@ -98,7 +99,7 @@
       <div class="stat-label">To Do</div>
     </div>
     <div class="stat-card">
-      <div class="stat-num" style="color:#a0aec0">2</div>
+      <div class="stat-num" style="color:#a0aec0">5</div>
       <div class="stat-label">Tasks (Backlog)</div>
     </div>
   </div>
@@ -254,13 +255,13 @@
   <div class="task-card">
     <div class="task-header">
       <div class="task-icon">T1</div>
-      <div class="task-title">הגדרת כפתור "בטל פגישה" כ-disabled שעה לפני ואחרי הפגישה</div>
+      <div class="task-title">הגדרת כפתור "בטל פגישה" כ-disabled מרגע שליחת הודעת הווצאפ</div>
       <span class="jira-key">SFC-231</span>
       <span class="status-badge status-backlog">Backlog</span>
     </div>
     <div class="task-body">
-      <strong>מה צריך לעשות:</strong> הכפתור יישאר גלוי בכל עת, אך יהפוך ל-disabled (לא לחיץ) החל משעה לפני מועד הפגישה ועד לאחריה.<br>
-      <strong>למה לא להסיר:</strong> הוסכם עם הצוות שהסרה תגרום למשתמשים לחפש את הכפתור. Disabled עדיף על invisible.<br>
+      <strong>מה צריך לעשות:</strong> הכפתור יישאר גלוי בכל עת, אך יהפוך ל-disabled (לא לחיץ) מרגע שנשלחת הודעת הווצאפ (שעה לפני הפגישה או פחות). הסיבה: ברגע שההודעה נשלחת, לנשים יש את הטלפונים אחת של השנייה והן יכולות לתקשר ישירות.<br>
+      <strong>עדכון 19.3:</strong> הניסוח עודכן בהתאם להחלטת גלית והצוות מפגישה פנימית.<br>
     </div>
   </div>
 
@@ -277,12 +278,113 @@
     </div>
   </div>
 
+  <div class="task-card">
+    <div class="task-header">
+      <div class="task-icon">T3</div>
+      <div class="task-title">שינוי צבעי התכתבות: תכלת-ירוק במקום תכלת-אפור</div>
+      <span class="status-badge status-backlog">Backlog</span>
+    </div>
+    <div class="task-body">
+      <strong>מה צריך לעשות:</strong> כעת ההתכתבות בין הנשים מוצגת בצבעים תכלת-אפור. יש לשנות כך שהודעות שלי (המשתמשת) יישארו בתכלת, והודעות החברה יוצגו בירוק במקום אפור.<br>
+      <strong>מקור:</strong> מייל מגלית, 19.3.2026
+    </div>
+  </div>
+
+  <div class="task-card">
+    <div class="task-header">
+      <div class="task-icon">T4</div>
+      <div class="task-title">תיקון טקסט קביעה מחדש לאחר פגישה שהתקיימה</div>
+      <span class="status-badge status-backlog">Backlog</span>
+    </div>
+    <div class="task-body">
+      <strong>מה צריך לעשות:</strong> כאשר פגישה כבר התקיימה והמשתמשת רוצה לקבוע פגישה נוספת, מופיע הטקסט: "סליחה, אני נאלצת לקבוע מחדש, מיד שולחת לך מועד לפגישה" - שלא הגיוני כי לא מתבצעת ביטול אלא קביעת פגישה חדשה. יש להתאים את הטקסט למצב.<br>
+      <strong>מקור:</strong> מייל מגלית, 19.3.2026. גלית תשלח צילום מסך בווצאפ.
+    </div>
+  </div>
+
+  <div class="section-title">מחיקת חשבון - החלטות גלית</div>
+  <p style="color:#4a5568; font-size:14px; margin-bottom:20px; line-height:1.6;">מסמך שאלות הבהרה נשלח לגלית בנושא תרחישי מחיקת משתמשת. להלן ההחלטות שהתקבלו (מתוך הערות גלית על המסמך):</p>
+
+  <table style="width:100%; border-collapse:collapse; background:white; border-radius:14px; overflow:hidden; box-shadow:0 2px 12px rgba(0,0,0,0.08); margin-bottom:24px;">
+    <thead>
+      <tr style="background:#6B4F3A; color:white;">
+        <th style="padding:12px 16px; text-align:right; width:30px;">#</th>
+        <th style="padding:12px 16px; text-align:right;">שאלה</th>
+        <th style="padding:12px 16px; text-align:right;">החלטת גלית</th>
+        <th style="padding:12px 16px; text-align:right; width:60px;">עדיפות</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr style="border-bottom:1px solid #f0f0f0;">
+        <td style="padding:12px 16px; font-weight:700; color:#6B4F3A;">1</td>
+        <td style="padding:12px 16px; color:#2d3748; font-size:14px;">מה תראה המשתמשת שנשארת בשיחות צ'אט קיימות?</td>
+        <td style="padding:12px 16px; color:#4a5568; font-size:14px;">להחליף שם/תמונה בניסוח: <strong>"המשתמשת כבר אינה חברה בקבוצה"</strong></td>
+        <td style="padding:12px 16px; text-align:center;"><span class="severity sev-high">גבוהה</span></td>
+      </tr>
+      <tr style="border-bottom:1px solid #f0f0f0; background:#fafafa;">
+        <td style="padding:12px 16px; font-weight:700; color:#6B4F3A;">2</td>
+        <td style="padding:12px 16px; color:#2d3748; font-size:14px;">מה קורה לפגישות מתוזמנות?</td>
+        <td style="padding:12px 16px; color:#4a5568; font-size:14px;">
+          ביטול אוטומטי + התראה: <strong>"פגישה בוטלה כי המשתמשת כבר אינה חברה בקבוצה"</strong><br><br>
+          בנוסף, לפני המחיקה להציג למוחקת: <strong>"רגע, מה עם הקפה? קבעת עם [שם] ב-[תאריך]. מחיקת הפרופיל תבטל את האפשרות שלכן לתקשר. בטוחה שאת רוצה להמשיך?"</strong>
+        </td>
+        <td style="padding:12px 16px; text-align:center;"><span class="severity sev-high">גבוהה</span></td>
+      </tr>
+      <tr style="border-bottom:1px solid #f0f0f0;">
+        <td style="padding:12px 16px; font-weight:700; color:#6B4F3A;">3</td>
+        <td style="padding:12px 16px; color:#2d3748; font-size:14px;">האם להודיע למשתמשת שנשארת?</td>
+        <td style="padding:12px 16px; color:#4a5568; font-size:14px;"><strong>כן</strong> - לשלוח התראה חד-פעמית</td>
+        <td style="padding:12px 16px; text-align:center;"><span class="severity sev-high">גבוהה</span></td>
+      </tr>
+      <tr style="border-bottom:1px solid #f0f0f0; background:#fafafa;">
+        <td style="padding:12px 16px; font-weight:700; color:#6B4F3A;">4</td>
+        <td style="padding:12px 16px; color:#2d3748; font-size:14px;">האם שרשור השיחה יישאר ברשימת הצ'אטים?</td>
+        <td style="padding:12px 16px; color:#4a5568; font-size:14px;">
+          <strong>לא יופיע ברשימת הצ'אטים</strong> של המשתמשת שנשארת, אבל תיעוד השיחות יישמר במערכת הניהול.<br><br>
+          בניסיון להיכנס לפרופיל של המשתמשת שמחקה: <strong>"המשתמשת כבר אינה חברה בקבוצה"</strong>
+        </td>
+        <td style="padding:12px 16px; text-align:center;"><span class="severity sev-med">בינוני</span></td>
+      </tr>
+      <tr style="border-bottom:1px solid #f0f0f0;">
+        <td style="padding:12px 16px; font-weight:700; color:#6B4F3A;">5</td>
+        <td style="padding:12px 16px; color:#2d3748; font-size:14px;">מה עם פגישות שכבר התקיימו?</td>
+        <td style="padding:12px 16px; color:#4a5568; font-size:14px;"><strong>השרשור יישאר</strong> בהיסטוריית הפגישות</td>
+        <td style="padding:12px 16px; text-align:center;"><span class="severity sev-med">בינוני</span></td>
+      </tr>
+      <tr style="border-bottom:1px solid #f0f0f0; background:#fafafa;">
+        <td style="padding:12px 16px; font-weight:700; color:#6B4F3A;">6</td>
+        <td style="padding:12px 16px; color:#2d3748; font-size:14px;">טון ונוסח ההודעה למשתמשת שנשארת</td>
+        <td style="padding:12px 16px; color:#4a5568; font-size:14px;">
+          נוסח גלית: <strong>"החברה לשיחה יצאה להפסקה מהקבוצה... אבל הקומקום כבר רותח! יש כאן עוד המון נשים נהדרות שרק מחכות להזמנה לקפה ממך. מי תהיה החברה הבאה?"</strong>
+        </td>
+        <td style="padding:12px 16px; text-align:center;"><span class="severity sev-low">נמוך</span></td>
+      </tr>
+      <tr>
+        <td style="padding:12px 16px; font-weight:700; color:#6B4F3A;">7</td>
+        <td style="padding:12px 16px; color:#2d3748; font-size:14px;">תקופת חסד לפני מחיקה סופית</td>
+        <td style="padding:12px 16px; color:#4a5568; font-size:14px;">
+          <strong>תקופת חסד של 30 יום.</strong><br>
+          נוטיפיקציה ביום ה-29: <strong>"מחר אנחנו נפרדות... הפרופיל שלך עומד להימחק. רוצה להישאר איתנו ולשמור על כל השיחות והחברות? לחיצה אחת והכל חוזר לקדמותו"</strong>
+        </td>
+        <td style="padding:12px 16px; text-align:center;"><span class="severity sev-med">בינוני</span></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div style="background:#f7fafc; border-radius:12px; padding:16px 20px; border-right:4px solid #A0724A; margin-bottom:24px;">
+    <strong style="color:#6B4F3A;">מקרי קצה (לידיעה):</strong>
+    <ul style="color:#4a5568; font-size:14px; margin:8px 16px 0; line-height:1.8;">
+      <li>שתי משתמשות מוחקות - ניתן למחוק את נתוני השיחה לגמרי</li>
+      <li>מחיקה באמצע שיחה - משתמשת ב' צריכה לראות שינוי מצב מיידי ולא להיות מסוגלת לשלוח</li>
+    </ul>
+  </div>
+
 
   </div>
 </div>
 
 <div class="footer">
-  נוצר אוטומטית מ-2 שיחות ווצאפ | 6 צילומי מסך | 17.3.2026
+  נוצר אוטומטית מ-2 שיחות ווצאפ + מייל מגלית | 6 צילומי מסך | עודכן: 19.3.2026
 </div>
 
 </body>
